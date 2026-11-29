@@ -163,3 +163,19 @@ input[type="file"]::file-selector-button:hover
 }
 
 
+
+/* edit [29/11/2026] */
+input[disabled]:hover,
+input[disabled]:active,
+button[disabled]:hover,
+button[disabled]:active
+{
+    border: none !important;
+    outline: none !important;
+}
+
+input[type="text"]:hover,
+input[type="text"]:active
+{
+    outline-width: 6px;
+}

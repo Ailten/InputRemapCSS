@@ -226,3 +226,12 @@ input[type="combobox"][invalid]
 {
     background-color: #FFF;
 }
+
+
+
+/* edit [29/11/2026] */
+input[disabled],
+button[disabled]
+{
+    background-color: rgba(220, 220, 220, 0.4);
+}
